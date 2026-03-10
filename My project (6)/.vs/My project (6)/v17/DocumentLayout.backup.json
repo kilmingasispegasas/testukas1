@@ -14,24 +14,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "noiseGen.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\testukas1\\testukas1\\My project (6)\\Assets\\Scripts\\noiseGen.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\noiseGen.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\testukas1\\testukas1\\My project (6)\\Assets\\Scripts\\noiseGen.cs",
-              "RelativeToolTip": "Assets\\Scripts\\noiseGen.cs",
+              "Title": "NoiseGen.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\testukas1\\testukas1\\My project (6)\\Assets\\Scripts\\NoiseGen.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NoiseGen.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\testukas1\\testukas1\\My project (6)\\Assets\\Scripts\\NoiseGen.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NoiseGen.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-08T08:07:44.084Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }
