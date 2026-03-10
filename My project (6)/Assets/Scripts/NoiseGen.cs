@@ -37,7 +37,7 @@ public class NoiseGen : MonoBehaviour
         float[,] landmassMap = new float[width, height];
         float[,] temperatureMap = new float[width, height];
         float[,] humidityMap = new float[width, height];
-
+        
         for (int x = 0; x < width; x++)
         {
             for (int y = 0; y < height; y++)
@@ -58,10 +58,11 @@ public class NoiseGen : MonoBehaviour
             }
         }
     }
-
+    public float heightMultiplier = 10f;
     void SpawnTile(int x, int y, float landmass, float temperature, float humidity)
     {
         GameObject prefabToSpawn = null;
+        float yposition = landmass * heightMultiplier;
 
         if (landmass < waterLevel)
         {
@@ -73,6 +74,7 @@ public class NoiseGen : MonoBehaviour
         }
         else
         {
+
             foreach (Biome biome in landBiomes)
             {
                 if (temperature >= biome.minTemp && temperature <= biome.maxTemp &&
@@ -90,7 +92,7 @@ public class NoiseGen : MonoBehaviour
 
         if (prefabToSpawn != null)
         {
-            Vector3 spawnPosition = new Vector3(x, 0, y);
+            Vector3 spawnPosition = new Vector3(x, yposition, y);
             Instantiate(prefabToSpawn, spawnPosition, Quaternion.identity, this.transform);
         }
     }
