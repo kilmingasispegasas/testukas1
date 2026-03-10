@@ -156,7 +156,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   width: 256
   height: 256
-  scale: 15
+  scale: 50
   landmassOffset:
     x: 0
     y: 0
