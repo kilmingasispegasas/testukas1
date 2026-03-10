@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: b4f152e0498484391a9f0d5a1facf03b, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -199,6 +199,7 @@ MonoBehaviour:
     - {fileID: 3637238301024323313, guid: 551a45b4614ae904eb9f890b9ef72475, type: 3}
     - {fileID: 8621147689462955092, guid: 43558fb64390fea4b81b49389aeb0f67, type: 3}
     - {fileID: 1704327238143547128, guid: a126bb03b1ee6e34291c4291ce7f05fc, type: 3}
+  heightMultiplier: 10
 --- !u!64 &443424949
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -466,7 +467,7 @@ Transform:
   m_GameObject: {fileID: 963194225}
   serializedVersion: 2
   m_LocalRotation: {x: 0.18729304, y: -0, z: -0, w: 0.98230416}
-  m_LocalPosition: {x: 0, y: 4.43, z: -10}
+  m_LocalPosition: {x: 16.44, y: 21.93, z: -21.09}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
